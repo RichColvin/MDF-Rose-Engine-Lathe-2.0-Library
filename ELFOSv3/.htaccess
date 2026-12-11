@@ -1,0 +1,6 @@
+# The ELFOS v3 User Manual moved to its own site on 11 December 2026:
+# https://elfos.colvintools.com/ (GitHub repo RichColvin/ELFOS).
+# Every old address under /ELFOSv3/ is sent to the same page there,
+# e.g. /ELFOSv3/Config-M3.html -> https://elfos.colvintools.com/Config-M3.html
+# Upload this file to the ELFOSv3 folder on the mdfre2 web server.
+Redirect 301 /ELFOSv3/ https://elfos.colvintools.com/
