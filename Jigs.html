@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>MDF Rose Engine 2.0 - Jigs, Fixtures, and Add-Ons</title>
+    <link rel="shortcut icon" type="image/ico" href="favicon.ico">
+    <link rel="icon" type="image/png" sizes="16x16" href="Images/favicon.png">
+
+<!-- ################################################### -->
+<!-- Style Sheets                                        -->
+<!-- ################################################### -->
+<style>
+    body { background-color: #E6E6E6; font-family: Georgia, serif; font-size: 16px; }
+    hr.style1 {
+        border: 0;
+        height: 3px;
+        background-image: linear-gradient(to right,
+            rgba(0, 0, 0, 0),
+            rgba(0, 0, 255, 0.75),
+            rgba(0, 0, 0, 0));
+    }
+    h2 { color: DarkBlue; margin-top: 18px; margin-bottom: 6px; }
+    ul.jigs { margin-top: 6px; padding-left: 20px; }
+    ul.jigs > li { margin-bottom: 14px; }
+    .links { margin-top: 3px; font-size: 15px; }
+    .links a { margin-right: 4px; }
+    .note { color: #555555; font-style: italic; }
+    .vol { color: #555555; font-size: 13px; }
+</style>
+</head>
+
+<body>
+
+<!-- ################################################### -->
+<!-- Header                                              -->
+<!-- ################################################### -->
+<table width="100%" border=0>
+        <col width="10%">
+        <col width="*">
+        <col width="10%">
+    <tr valign="bottom">
+        <td align="left">
+            <a href="javascript:history.back()"><img src="Images/BackButton.png" width="30px"></a>
+        </td>
+        <td align="center" valign="top">
+            <font color="DarkBlue" size="6"><b>Jigs, Fixtures, and Add-Ons</b></font>
+            <br>
+            <font color="DarkBlue" size="5"><b>for the MDF Rose Engine Lathe 2.0</b></font>
+        </td>
+        <td align="right">
+            <a href="index.html"><img src="Images/Books.png" width="50px"></a>
+        </td>
+    </tr>
+</table>
+
+<hr class="style1">
+
+<!-- ################################################### -->
+<!-- Body                                                -->
+<!-- ################################################### -->
+<p>Each jig, fixture, or add-on below has its own set of building instructions (PDF), including the bill of materials, and links to any parts which are 3D-printed.  The other parts have 3D-print files only, for now.</p>
+
+<table style="width: 100%;">
+    <tr style="vertical-align: top;">
+        <!-- ########################################### -->
+        <!-- Left Column                                 -->
+        <td style="width: 48%;">
+
+        <!-- ******************************************* -->
+        <!-- Main Machine Add-ons                        -->
+            <h2>Main Machine Add-ons</h2>
+            <ul class="jigs">
+                <li><b>Rosette Phaser / Multiplier</b> - a second stepper motor drives the rosettes separately from the spindle (M3 axis).
+                    <div class="links">
+                        <a href="Documents/Jigs/MDF%20RE%202.0%20-%20Rosette%20Phaser%20-%20Multiplier.pdf" target="new">Instructions (PDF)</a> &bull;
+                        <span class="note">no 3D-printed parts</span>
+                    </div></li>
+                <li><b>Pumping Mechanism</b> - attaches to the back of the headstock&rsquo;s T-tracks; works with the phaser and allows rocking whilst pumping.
+                    <div class="links">
+                        <a href="Documents/Jigs/MDF%20RE%202.0%20-%20Pumping%20Mechanism.pdf" target="new">Instructions (PDF)</a> &bull;
+                        <a href="3DPrint-Pump-Rubber.html">3D-printed rubbers</a>
+                    </div></li>
+                <li><b>Spindle Oilers</b> - oiler cups, caps, and drip pans for the spindle bushings.
+                    <div class="links">
+                        <a href="Documents/Jigs/MDF%20RE%202.0%20-%20Spindle%20Oilers.pdf" target="new">Instructions (PDF)</a> &bull;
+                        <a href="3DPrint-Oilers.html">3D-printed parts</a>
+                    </div></li>
+                <li><b>Retractor</b> - a stepper-motor-driven arm which moves the cutter, e.g., to change fading during the cut.
+                    <div class="links">
+                        <a href="Documents/Jigs/MDF%20RE%202.0%20-%20Retractor.pdf" target="new">Instructions (PDF)</a> &bull;
+                        <a href="3DPrint-Retractor.html">3D-printed parts</a>
+                    </div></li>
+                <li><b>Double Rubber</b> - the double rubber from the build manual, designed by Kevin Hazeldine.
+                    <div class="links">
+                        <span class="note">no instructions yet</span> &bull;
+                        <a href="3DPrint-DoubleRubber.html">3D-printed parts</a>
+                    </div></li>
+                <li><b>Bungie Block &amp; Button</b> - designed by John Henderson for the MDF Rose Engine Lathe 2.0 (Fusion 360 files).
+                    <div class="links">
+                        <span class="note">no instructions yet</span> &bull;
+                        <a href="3DPrint-Bungie.html">3D-printed parts</a>
+                    </div></li>
+            </ul>
+
+            <hr class="style1">
+
+        <!-- ******************************************* -->
+        <!-- Amplitude Adjusters                         -->
+            <h2>Amplitude Adjusters</h2>
+            <ul class="jigs">
+                <li><b>Amplitude Adjuster</b> - sets how much of the rosette&rsquo;s pattern is transferred to the work.
+                    <div class="links">
+                        <a href="Documents/Jigs/MDF%20RE%202.0%20-%20Amplitude%20Adjuster.pdf" target="new">Instructions (PDF)</a> &bull;
+                        <a href="3DPrint-AA.html">3D-printed parts</a>
+                    </div></li>
+                <li><b>Dynamic Amplitude Adjuster</b> - replaces AA2 with a stepper-motor-driven rubber carrier, so the amplitude can change during the cut (requires a system like ELFOS).
+                    <div class="links">
+                        <a href="Documents/Jigs/MDF%20RE%202.0%20-%20Dynamic%20Amplitude%20Adjuster.pdf" target="new">Instructions (PDF)</a> &bull;
+                        <a href="3DPrint-DynamicAA.html">3D-printed parts</a>
+                    </div></li>
+                <li><b>Dynamic AA with Rosette Fading</b> - a rubber carrier whose lever arm is turned by a stepper motor to fade between two rosettes.
+                    <div class="links">
+                        <a href="Documents/Jigs/MDF%20RE%202.0%20-%20Dynamic%20AA%20with%20Rosette%20Fading.pdf" target="new">Instructions (PDF)</a> &bull;
+                        <a href="3DPrint-Fading.html">3D-printed parts</a>
+                    </div></li>
+            </ul>
+        </td>
+
+        <td style="width: 4%;"></td>
+
+        <!-- ########################################### -->
+        <!-- Right Column                                -->
+        <td style="width: 48%;">
+
+        <!-- ******************************************* -->
+        <!-- Slides                                      -->
+            <h2>Slides</h2>
+            <ul class="jigs">
+                <li><b>Curvilinear Slide</b> - follows a template, held against it with a weight, to cut curvilinear patterns.
+                    <div class="links">
+                        <a href="Documents/Jigs/MDF%20RE%202.0%20-%20Curvilinear%20Slide.pdf" target="new">Instructions (PDF)</a> &bull;
+                        <a href="3DPrint-Curvilinear.html">3D-printed templates &amp; parts</a>
+                    </div></li>
+                <li><b>Spherical Slide</b> - replaces the cross-slide&rsquo;s bottom piece so the cutter can pivot for spherical work.
+                    <div class="links">
+                        <a href="Documents/Jigs/MDF%20RE%202.0%20-%20Spherical%20Slide.pdf" target="new">Instructions (PDF)</a> &bull;
+                        <span class="note">no 3D-printed parts</span>
+                    </div></li>
+            </ul>
+
+            <hr class="style1">
+
+        <!-- ******************************************* -->
+        <!-- Control System                              -->
+            <h2>Control System</h2>
+            <ul class="jigs">
+                <li><b>ELFOS</b> - the stepper motor control system:  general information &amp; bill of materials, the MDF case, and the electronics (3 parts in one PDF).
+                    <div class="links">
+                        <a href="Documents/Jigs/MDF%20RE%202.0%20-%20ELFOS.pdf" target="new">Instructions (PDF)</a> &bull;
+                        <a href="3DPrint-ELFOS.html">3D-printed parts</a>
+                    </div></li>
+            </ul>
+
+            <hr class="style1">
+
+        <!-- ******************************************* -->
+        <!-- Other Parts (3D-printed, no instructions yet) -->
+            <h2>Other Parts</h2>
+            <ul class="jigs">
+                <li><b>Spindle Drive Gear / Stepper Pulley</b> - the GT2 gear used to drive the spindle and/or rosettes (a machined one is recommended).
+                    <div class="links">
+                        <span class="note">no instructions yet</span> &bull;
+                        <a href="3DPrint-Base.html">3D-printed parts</a>
+                    </div></li>
+                <li><b>Limit Switch Mount</b> - holders for mounting a limit switch on a magnetic base.
+                    <div class="links">
+                        <span class="note">no instructions yet</span> &bull;
+                        <a href="3DPrint-LimSw.html">3D-printed parts</a>
+                    </div></li>
+                <li><b>Dust Collection Hoods</b> - a two-piece hood aligned with the spindle for a 4&quot; hose, and John Manura&rsquo;s hood.
+                    <div class="links">
+                        <span class="note">no instructions yet</span> &bull;
+                        <a href="3DPrint-DustHood.html">3D-printed parts</a>
+                    </div></li>
+                <li><b>Barrel Chuck</b> - a very light weight work-holding chuck for 2.5&quot; work, threaded 1&quot;-8.
+                    <div class="links">
+                        <span class="note">no instructions yet</span> &bull;
+                        <a href="3DPrint-BarrelChuck.html">3D-printed parts</a>
+                    </div></li>
+            </ul>
+        </td>
+    </tr>
+</table>
+
+</body>
+</html>

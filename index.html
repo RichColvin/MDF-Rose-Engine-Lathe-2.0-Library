@@ -53,116 +53,52 @@
 <font face="Georgia">
 
 <center>
-    <img src="Bookshelf/Bookshelf-21.png" Width="1050px" alt="HTML Map" border="0" usemap="#html1">
-
-<!-- area map based on an image size of 1000px wide -->
-    <map name = "html1">
-
-<!-- 
-        <area shape = "poly" coords = "33,82,77,37,77,58,133,63,133,106,77,106,77,128" 
-            href="javascript:history.back()"
-            />
--->
-
 <!-- ################################################### -->
-<!-- User Guides - Row 1 -->
-
-<!-- ELFOS User's Guide - V3 -->
-        <area shape = "rect" coords = "30,212,110,634" 
-            href="https://elfos.colvintools.com/index.html"
-            target = "_new" 
-            />
-<!-- MDF RE 2.0 User Manual -->
-        <area shape = "rect" coords = "112,216,176,634" 
-            href="Documents/MDF RE 2.0 - User Manual.pdf" target="new" 
-            />
-<!-- Rose Engine Startup Checklist -->
-        <area shape = "rect" coords = "177,232,223,634" 
-            href="https://ornamentalturners.info/index.php?n=Main.StartupActivities" target="new" 
-            />
-<!-- OT Book of Knowledge -->
-        <area shape = "rect" coords = "331,216,402,634" 
-            href="https://ornamentalturners.info"
-            target = "_new" 
-            />
-            
-<!-- Ornamental Turner's Handy Book -->
-        <area shape = "rect" coords = "417,248,739,295" 
-            href="Documents/OTHB.pdf" target="new"
-            />
-<!-- How do I buy an MDF Rose Engine Lathe -->
-        <area shape = "rect" coords = "417,293,750,327" 
-            href="https://www.colvintools.com/MDF-RE 2.0.html" target="new"
-            />
-<!-- Sharpening Handbook -->
-        <area shape = "rect" coords = "790,250,1009,326" 
-            href="https://www.sharpeninghandbook.info/"
-            target = "_new" 
-            />
-
-<!-- MDF RE Lathe YouTube Channel -->
-        <area shape = "rect" coords = "432,360,743,576" 
-            href="https://youtube.com/playlist?list=PL9WeBVI2Iby7bLcExxk72PWR_7lC9pFkR"
-            target = "_new"
-            />
-
-<!-- Colvin Tools -->
-        <area shape = "rect" coords = "867,327,931,634" 
-            href="https://www.colvintools.com/MDF-RE%20-%20Rosettes.html" target="new"
-            />
-        <area shape = "rect" coords = "932,327,1020,634" 
-            href="https://www.ColvinTools.com/" target="new"
-            />
-
+<!-- Bookshelf:  each book is a link placed over the     -->
+<!-- picture, sized in % of the SVG (751 x 924.3) so the -->
+<!-- links stay aligned at any width.                    -->
 <!-- ################################################### -->
-<!-- User Guides - Row 2 -->
+<style>
+    .shelf { position: relative; width: 100%; max-width: 1050px; }
+    .shelf img { display: block; width: 100%; height: auto; }
+    .shelf a.book { position: absolute; display: block; }
+    .shelf a.book:hover { outline: 3px solid rgba(255, 215, 0, 0.8); }
+</style>
+<div class="shelf">
+    <img src="Bookshelf/%20Bookshelf-22.svg" alt="MDF Rose Engine 2.0 Library bookshelf">
 
-<!-- Instructions for Building - Base & Headstock -->
-        <area shape = "rect" coords = "30,793,102,1211" 
-            href="Documents/MDF RE 2.0 - Instructions, Case.pdf" target="new"
-            />
-<!-- Instructions for Building - Machined Parts -->
-        <area shape = "rect" coords = "104,793,171,1211" 
-            href="Documents/MDF RE 2.0 - Instructions, Machined.pdf" target="new"
-            />
-<!-- Control System for Spindle Stepper Motor - Instructions for Building -->
-        <area shape = "rect" coords = "174,793,241,1211" 
-            href="Documents/MDF RE 2.0 - Instructions, Control System - Spindle Stepper Motor.pdf" target="new"
-            />
-<!-- ELFOS - Vol 1:  Hardware -->
-        <area shape = "rect" coords = "243,793,312,1211" 
-            href="Documents/ELFOS%20-%20Instructions,%20Vol%201.pdf" target="new"
-            />
-<!-- ELFOS - Vol 2:  Software -->
-        <area shape = "rect" coords = "314,793,386,1211" 
-            href="https://elfos.colvintools.com/Upgrading.html" target="new"
-            />
-<!-- 3D Printing Models -->
-        <area shape = "rect" coords = "387,793,442,1211" 
-            href="https://mdfre2.colvintools.com/3DPrinting/" target="new"
-            />
-<!-- Jigs, Fixtures, and Add-Ons, vol 1 -->
-        <area shape = "rect" coords = "443,793,508,1211" 
-            href="Documents/MDF RE 2.0 - Instructions, Jigs, Fixtures, and Add-Ons - Vol 1.pdf" target="new"
-            />
-<!-- Jigs, Fixtures, and Add-Ons, vol 2 -->
-        <area shape = "rect" coords = "509,793,574,1211" 
-            href="Documents/MDF RE 2.0 - Instructions, Jigs, Fixtures, and Add-Ons - Vol 2.pdf" target="new"
-            />
-<!-- Jigs, Fixtures, and Add-Ons, vol 3 -->
-        <area shape = "rect" coords = "575,793,641,1211" 
-            href="Documents/MDF RE 2.0 - Instructions, Jigs, Fixtures, and Add-Ons - Vol 3.pdf" target="new"
-            />
+<!-- User Guides & Catalogs - Shelf 1 -->
+        <!-- User Manual Ver 3.1 (ELFOS v3 User&#x27;s Guide) -->
+        <a class="book" href="https://elfos.colvintools.com/index.html" target="_new" title="User Manual Ver 3.1 (ELFOS v3 User&#x27;s Guide)" style="left:2.73%; top:16.50%; width:7.87%; height:32.51%;"></a>
+        <!-- MDF RE 2.0 User Manual -->
+        <a class="book" href="Documents/MDF%20RE%202.0%20-%20User%20Manual.pdf" target="_new" title="MDF RE 2.0 User Manual" style="left:10.60%; top:16.66%; width:6.15%; height:32.35%;"></a>
+        <!-- Rose Engine Startup Checklist -->
+        <a class="book" href="https://ornamentalturners.info/index.php?n=Main.StartupActivities" target="_new" title="Rose Engine Startup Checklist" style="left:16.75%; top:17.85%; width:4.17%; height:31.16%;"></a>
+        <!-- Ornamental Turning Book of Knowledge -->
+        <a class="book" href="https://ornamentalturners.info" target="_new" title="Ornamental Turning Book of Knowledge" style="left:31.42%; top:16.66%; width:6.87%; height:32.35%;"></a>
+        <!-- Ornamental Turner&#x27;s Handy Book -->
+        <a class="book" href="https://rosetta.colvintools.com/Documents/OTHB.pdf" target="_new" title="Ornamental Turner&#x27;s Handy Book" style="left:39.80%; top:19.33%; width:30.77%; height:3.17%;"></a>
+        <!-- How do I buy an MDF Rose Engine Lathe? -->
+        <a class="book" href="https://www.colvintools.com/MDF-RE%202.0.html" target="_new" title="How do I buy an MDF Rose Engine Lathe?" style="left:39.80%; top:22.61%; width:31.65%; height:2.66%;"></a>
+        <!-- MDF Rose Engine Lathe YouTube playlist -->
+        <a class="book" href="https://youtube.com/playlist?list=PL9WeBVI2Iby7bLcExxk72PWR_7lC9pFkR" target="_new" title="MDF Rose Engine Lathe YouTube playlist" style="left:38.43%; top:25.42%; width:43.82%; height:23.48%;"></a>
+        <!-- Sharpening Handbook -->
+        <a class="book" href="https://www.sharpeninghandbook.info/" target="_new" title="Sharpening Handbook" style="left:75.35%; top:19.33%; width:20.92%; height:5.94%;"></a>
+        <!-- Colvin Tools - Rosettes -->
+        <a class="book" href="https://www.colvintools.com/MDF-RE%20-%20Rosettes.html" target="_new" title="Colvin Tools - Rosettes" style="left:82.53%; top:25.42%; width:6.09%; height:23.74%;"></a>
+        <!-- Colvin Tools - Catalog -->
+        <a class="book" href="https://www.ColvinTools.com/" target="_new" title="Colvin Tools - Catalog" style="left:88.62%; top:25.42%; width:8.48%; height:23.74%;"></a>
 
-<!-- Jon's site for the Original MDF RE -->
-        <area shape = "rect" coords = "956,794,1019,1211" 
-            href="http://www.rogueturner.com/" target="new"
-            />
-
-<!-- ################################################### -->
-<!-- User Guides - Row 3 -->
-    </map>
-
+<!-- Building an MDF Rose Engine 2.0 & Old User Manuals - Shelf 2 -->
+        <!-- Base &amp; Headstock, Volume 1 - Instructions for Building -->
+        <a class="book" href="Documents/MDF%20RE%202.0%20-%20Instructions,%20Case.pdf" target="_new" title="Base &amp; Headstock, Volume 1 - Instructions for Building" style="left:2.73%; top:61.39%; width:7.19%; height:32.50%;"></a>
+        <!-- Base &amp; Headstock, Volume 2 - Machined Parts -->
+        <a class="book" href="Documents/MDF%20RE%202.0%20-%20Instructions,%20Machined.pdf" target="_new" title="Base &amp; Headstock, Volume 2 - Machined Parts" style="left:9.92%; top:61.39%; width:6.70%; height:32.50%;"></a>
+        <!-- Jigs, Fixtures &amp; Add-ons -->
+        <a class="book" href="Jigs.html" title="Jigs, Fixtures &amp; Add-ons" style="left:16.62%; top:61.39%; width:6.28%; height:32.50%;"></a>
+        <!-- The Original MDF Rose Engine -->
+        <a class="book" href="http://www.rogueturner.com/" target="_new" title="The Original MDF Rose Engine" style="left:91.15%; top:61.39%; width:6.09%; height:32.50%;"></a>
+</div>
 </center>
 
 <font color="#E6E6E6" size=1>This library provides documentation about the MDF Rose Engine Lathe 2.0:  how to build one, how to use it, and how to maintain it..</font>
